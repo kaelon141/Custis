@@ -1,0 +1,9 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Custis.Desktop.Features.Dashboard.DashboardWindow"
+        Title="Custis" Width="800" Height="520">
+  <StackPanel Margin="32" Spacing="12">
+    <TextBlock FontSize="26" FontWeight="SemiBold" Text="Custis" />
+    <TextBlock Text="Daemon connection unavailable in this build." />
+  </StackPanel>
+</Window>

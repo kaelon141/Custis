@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../Core/Custis.Application/Custis.Application.csproj" />
+  </ItemGroup>
+</Project>

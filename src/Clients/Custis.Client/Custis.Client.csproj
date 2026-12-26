@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../Core/Custis.Contracts/Custis.Contracts.csproj" />
+    <ProjectReference Include="../../Infrastructure/Custis.Ipc/Custis.Ipc.csproj" />
+  </ItemGroup>
+</Project>

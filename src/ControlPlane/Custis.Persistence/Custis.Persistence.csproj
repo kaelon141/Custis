@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Core/Custis.Application/Custis.Application.csproj" />
+  </ItemGroup>
+</Project>
